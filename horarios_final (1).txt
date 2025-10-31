@@ -1,0 +1,501 @@
+Professor;Dia_Semana;Horário;Disciplina;Turma
+Marina Z. Zartori;2ª;07h00-07h50;Geografia;1B
+Marina Z. Zartori;2ª;07h50-08h40;Geografia;1B
+Marina Z. Zartori;2ª;08h40-09h00;Geografia;2A
+Marina Z. Zartori;2ª;09h00-09h50;Intervalo;Intervalo
+Marina Z. Zartori;2ª;09h50-10h40;Geografia;2A
+Marina Z. Zartori;2ª;15h50-16h10;Intervalo;Intervalo
+Marina Z. Zartori;3ª;08h40-09h00;Geografia;1A
+Marina Z. Zartori;3ª;09h00-09h50;Intervalo;Intervalo
+Marina Z. Zartori;3ª;11h30-12h20;Geografia;3A
+Marina Z. Zartori;3ª;13h20-14h10;Geografia;7B
+Marina Z. Zartori;3ª;14h10-15h00;Geografia;7B
+Marina Z. Zartori;3ª;15h00-15h50;Geografia;6A
+Marina Z. Zartori;3ª;15h50-16h10;Intervalo;Intervalo
+Marina Z. Zartori;3ª;16h10-17h00;Geografia;6B
+Marina Z. Zartori;4ª;07h00-07h50;Geografia;9A
+Marina Z. Zartori;4ª;07h50-08h40;Geografia;9A
+Marina Z. Zartori;4ª;08h40-09h00;Geografia;1A
+Marina Z. Zartori;4ª;09h00-09h50;Intervalo;Intervalo
+Marina Z. Zartori;4ª;09h50-10h40;Geografia;1A
+Marina Z. Zartori;4ª;10h40-11h30;Geografia;8B
+Marina Z. Zartori;4ª;11h30-12h20;Geografia;8A
+Marina Z. Zartori;4ª;15h50-16h10;Intervalo;Intervalo
+Marina Z. Zartori;5ª;07h00-07h50;Geografia;9B
+Marina Z. Zartori;5ª;07h50-08h40;Geografia;9B
+Marina Z. Zartori;5ª;08h40-09h00;Intervalo;Intervalo
+Marina Z. Zartori;5ª;09h00-09h50;Geografia;8B
+Marina Z. Zartori;5ª;09h50-10h40;Geografia;8B
+Marina Z. Zartori;5ª;10h40-11h30;Geografia;8A
+Marina Z. Zartori;5ª;11h30-12h20;Geografia;8A
+Marina Z. Zartori;5ª;15h50-16h10;Intervalo;Intervalo
+Marina Z. Zartori;5ª;17h00-17h50;Geografia;6A
+Marina Z. Zartori;5ª;17h50-18h40;Geografia;6A
+Marina Z. Zartori;6ª;10h40-11h30;Geografia;2B
+Marina Z. Zartori;6ª;11h30-12h20;Geografia;2B
+Marina Z. Zartori;6ª;13h20-14h10;Geografia;6B
+Marina Z. Zartori;6ª;14h10-15h00;Geografia;6B
+Marina Z. Zartori;6ª;15h00-15h50;Geografia;7A
+Marina Z. Zartori;6ª;15h50-16h10;Intervalo;Intervalo
+Marina Z. Zartori;6ª;16h10-17h00;Geografia;7A
+Rafael V. de Carvalho;2ª;07h00-07h50;História;2B
+Rafael V. de Carvalho;2ª;07h50-08h40;História;2B
+Rafael V. de Carvalho;2ª;08h40-09h00;História;1B
+Rafael V. de Carvalho;2ª;09h00-09h50;Intervalo;Intervalo
+Rafael V. de Carvalho;2ª;09h50-10h40;História;1B
+Rafael V. de Carvalho;2ª;10h40-11h30;História;9A
+Rafael V. de Carvalho;2ª;11h30-12h20;História;9B
+Rafael V. de Carvalho;2ª;13h20-14h10;História;6A
+Rafael V. de Carvalho;2ª;14h10-15h00;História;6A
+Rafael V. de Carvalho;2ª;15h50-16h10;Intervalo;Intervalo
+Rafael V. de Carvalho;3ª;07h00-07h50;História;8A
+Rafael V. de Carvalho;3ª;07h50-08h40;História;8A
+Rafael V. de Carvalho;3ª;08h40-09h00;História;9B
+Rafael V. de Carvalho;3ª;09h00-09h50;Intervalo;Intervalo
+Rafael V. de Carvalho;3ª;09h50-10h40;História;9B
+Rafael V. de Carvalho;3ª;10h40-11h30;História;3A
+Rafael V. de Carvalho;3ª;15h50-16h10;Intervalo;Intervalo
+Rafael V. de Carvalho;4ª;07h00-07h50;História;1A
+Rafael V. de Carvalho;4ª;07h50-08h40;História;1A
+Rafael V. de Carvalho;4ª;08h40-09h00;História;9A
+Rafael V. de Carvalho;4ª;09h00-09h50;Intervalo;Intervalo
+Rafael V. de Carvalho;4ª;09h50-10h40;História;9A
+Rafael V. de Carvalho;4ª;13h20-14h10;História;6B
+Rafael V. de Carvalho;4ª;14h10-15h00;História;6B
+Rafael V. de Carvalho;4ª;15h50-16h10;Intervalo;Intervalo
+Rafael V. de Carvalho;5ª;09h00-09h50;Intervalo;Intervalo
+Rafael V. de Carvalho;5ª;10h40-11h30;Empreendedorismo;1A
+Rafael V. de Carvalho;5ª;11h30-12h20;Empreendedorismo;1A
+Rafael V. de Carvalho;5ª;15h50-16h10;Intervalo;Intervalo
+Rafael V. de Carvalho;6ª;07h00-07h50;FILOSOFIA;1A
+Rafael V. de Carvalho;6ª;07h50-08h40;FILOSOFIA;1A
+Rafael V. de Carvalho;6ª;08h40-09h00;FILOSOFIA;2B
+Rafael V. de Carvalho;6ª;09h00-09h50;Intervalo;Intervalo
+Rafael V. de Carvalho;6ª;09h50-10h40;FILOSOFIA;2A
+Rafael V. de Carvalho;6ª;10h40-11h30;FILOSOFIA;1B
+Rafael V. de Carvalho;6ª;11h30-12h20;FILOSOFIA;1B
+Rafael V. de Carvalho;6ª;15h50-16h10;Intervalo;Intervalo
+Antonio Fuzer;5ª;07h00-07h50;Sociologia;1BEM
+Antonio Fuzer;5ª;07h50-08h40;Sociologia;1BEM
+Antonio Fuzer;5ª;08h40-09h30;Sociologia;1AEM
+Antonio Fuzer;5ª;09h30-09h50;Intervalo;Intervalo
+Antonio Fuzer;5ª;09h50-10h40;Sociologia;1AEM
+Antonio Fuzer;5ª;10h40-11h30;Sociologia;2AEM
+Antonio Fuzer;5ª;11h30-12h20;Sociologia;2BEM
+Andresa F. Ali;2ª;08h40-09h00;Intervalo;Intervalo
+Andresa F. Ali;2ª;10h40-11h30;História;2AEM
+Andresa F. Ali;2ª;11h30-12h20;História;2AEM
+Andresa F. Ali;2ª;13h20-14h10;História;7A
+Andresa F. Ali;2ª;14h10-15h00;História;7A
+Andresa F. Ali;2ª;15h00-15h50;História;7B
+Andresa F. Ali;2ª;15h50-16h10;Intervalo;Intervalo
+Andresa F. Ali;2ª;16h10-17h00;História;7B
+Andresa F. Ali;4ª;08h40-09h00;Intervalo;Intervalo
+Andresa F. Ali;4ª;13h20-14h10;História;7B
+Andresa F. Ali;4ª;14h10-15h00;História;7A
+Andresa F. Ali;4ª;15h50-16h10;Intervalo;Intervalo
+Andresa F. Ali;6ª;07h00-07h50;História;8B
+Andresa F. Ali;6ª;07h50-08h40;História;8B
+Andresa F. Ali;6ª;08h40-09h00;Intervalo;Intervalo
+Andresa F. Ali;6ª;15h50-16h10;Intervalo;Intervalo
+Thiago;2ª;07h00-07h50;Ciências;8A
+Thiago;2ª;07h50-08h40;Ciências;8A
+Thiago;2ª;08h40-09h00;Intervalo;Intervalo
+Thiago;2ª;09h00-09h50;Ciências;8B
+Thiago;2ª;09h50-10h40;Ciências;8B
+Thiago;2ª;10h40-11h30;Ciências;9B
+Thiago;2ª;11h30-12h20;Ciências;9A
+Thiago;2ª;15h50-16h10;Intervalo;Intervalo
+Thiago;2ª;17h00-17h50;Ciências;6A
+Thiago;2ª;17h50-18h40;Ciências;6A
+Thiago;3ª;07h00-07h50;Biologia;3A
+Thiago;3ª;07h50-08h40;Biologia;3A
+Thiago;3ª;08h40-09h00;Biologia;1B
+Thiago;3ª;09h50-10h40;Biologia;1B
+Thiago;3ª;10h40-11h30;Biologia;1A
+Thiago;3ª;11h30-12h20;Biologia;1A
+Thiago;3ª;15h00-15h50;Ciências;6B
+Thiago;3ª;15h50-16h10;Intervalo;Intervalo
+Thiago;3ª;16h10-17h00;Ciências;6A
+Thiago;4ª;08h40-09h00;Intervalo;Intervalo
+Thiago;4ª;09h00-09h50;Ciências;9B
+Thiago;4ª;09h50-10h40;Ciências;9B
+Thiago;4ª;10h40-11h30;Ciências;8A
+Thiago;4ª;11h30-12h20;Ciências;8B
+Thiago;4ª;13h20-14h10;Ciências;7A
+Thiago;4ª;14h10-15h00;Ciências;7B
+Thiago;4ª;15h00-15h50;Ciências;6B
+Thiago;4ª;15h50-16h10;Intervalo;Intervalo
+Thiago;4ª;16h10-17h00;Ciências;6B
+Thiago;5ª;08h40-09h00;Intervalo;Intervalo
+Thiago;5ª;15h50-16h10;Intervalo;Intervalo
+Thiago;6ª;08h40-09h00;Biologia;2A
+Thiago;6ª;09h50-10h40;Biologia;2B
+Thiago;6ª;10h40-11h30;Ciências;9A
+Thiago;6ª;11h30-12h20;Ciências;9A
+Thiago;6ª;13h20-14h10;Ciências;7A
+Thiago;6ª;14h10-15h00;Ciências;7A
+Thiago;6ª;15h00-15h50;Ciências;7B
+Thiago;6ª;15h50-16h10;Intervalo;Intervalo
+Thiago;6ª;16h10-17h00;Ciências;7B
+Ailton;4ª;10h40-11h30;Química;3A
+Ailton;4ª;11h30-12h20;Química;3A
+Ailton;6ª;07h00-07h50;Química;2B
+Ailton;6ª;07h50-08h40;Química;2A
+Ailton;6ª;08h40-09h30;Química;1B
+Ailton;6ª;09h30-09h50;Intervalo;Intervalo
+Ailton;6ª;09h50-10h40;Química;1B
+Ailton;6ª;10h40-11h30;Química;1A
+Ailton;6ª;11h30-12h20;Química;1A
+William;2ª;07h00-07h50;Robótica;9A
+William;2ª;07h50-08h40;Robótica;9A
+William;2ª;08h40-09h00;Intervalo;Intervalo
+William;2ª;09h00-09h50;Robótica;9B
+William;2ª;09h50-10h40;Robótica;9B
+William;2ª;10h40-11h30;Matemática;3A
+William;2ª;11h30-12h20;Matemática;3A
+William;2ª;13h20-14h10;Robótica;7B
+William;2ª;14h10-15h00;Robótica;7B
+William;2ª;15h50-16h10;Intervalo;Intervalo
+William;3ª;09h00-09h50;Intervalo;Intervalo
+William;3ª;10h40-11h30;Robótica;8B
+William;3ª;11h30-12h20;Robótica;8B
+William;3ª;13h20-14h10;Matemática;6B
+William;3ª;14h10-15h00;Matemática;6B
+William;3ª;15h00-15h50;Robótica;7A
+William;3ª;15h50-16h10;Intervalo;Intervalo
+William;3ª;16h10-17h00;Robótica;7A
+William;3ª;17h00-17h50;STEAM;7B
+William;3ª;17h50-18h40;STEAM;7B
+William;4ª;09h00-09h50;Intervalo;Intervalo
+William;4ª;10h40-11h30;Matemática;1A
+William;4ª;11h30-12h20;Matemática;1A
+William;4ª;13h20-14h10;DPC;DPC
+William;4ª;14h10-15h00;DPC;DPC
+William;4ª;15h00-15h50;STEAM;6A
+William;4ª;15h50-16h10;Intervalo;Intervalo
+William;4ª;16h10-17h00;STEAM;6A
+William;4ª;17h00-17h50;Robótica;6B
+William;4ª;17h50-18h40;Robótica;6B
+William;5ª;07h00-07h50;Robótica;8A
+William;5ª;07h50-08h40;Robótica;8A
+William;5ª;08h40-09h30;Matemática;1B
+William;5ª;09h00-09h50;Intervalo;Intervalo
+William;5ª;09h50-10h40;Matemática;1B
+William;5ª;10h40-11h30;Matemática;2B
+William;5ª;11h30-12h20;Matemática;2A
+William;5ª;13h20-14h10;Matemática;6B
+William;5ª;14h10-15h00;Matemática;6B
+William;5ª;15h50-16h10;Intervalo;Intervalo
+William;6ª;09h00-09h50;Intervalo;Intervalo
+William;6ª;15h00-15h50;Matemática;6B
+William;6ª;15h50-16h10;Intervalo;Intervalo
+William;6ª;16h10-17h00;Matemática;6B
+William;6ª;17h00-17h50;Robótica;6A
+William;6ª;17h50-18h40;Robótica;6A
+Leila;2ª;07h00-07h50;Matemática;8B
+Leila;2ª;07h50-08h40;Matemática;8B
+Leila;2ª;08h40-09h00;Intervalo;Intervalo
+Leila;2ª;09h00-09h50;Matemática;8A
+Leila;2ª;09h50-10h40;Matemática;8A
+Leila;2ª;15h00-15h50;Matemática;6A
+Leila;2ª;15h50-16h10;Intervalo;Intervalo
+Leila;2ª;16h10-17h00;Matemática;6A
+Leila;2ª;17h00-17h50;Matemática;7B
+Leila;2ª;17h50-18h40;Matemática;7B
+Leila;3ª;08h40-09h00;Intervalo;Intervalo
+Leila;3ª;09h00-09h50;Matemática;8B
+Leila;3ª;09h50-10h40;Matemática;8B
+Leila;3ª;10h40-11h30;Matemática;8A
+Leila;3ª;11h30-12h20;Matemática;8A
+Leila;3ª;13h20-14h10;Matemática;6A
+Leila;3ª;14h10-15h00;Matemática;6A
+Leila;3ª;15h00-15h50;Matemática;7B
+Leila;3ª;15h50-16h10;Intervalo;Intervalo
+Leila;3ª;16h10-17h00;Matemática;7B
+Leila;4ª;08h40-09h00;Intervalo;Intervalo
+Leila;4ª;09h00-09h50;Matemática;8B
+Leila;4ª;09h50-10h40;Matemática;8B
+Leila;4ª;10h40-11h30;DPC;DPC
+Leila;4ª;11h30-12h20;DPC;DPC
+Leila;4ª;13h20-14h10;DPC;DPC
+Leila;4ª;14h10-15h00;DPC;DPC
+Leila;4ª;15h50-16h10;Intervalo;Intervalo
+Leila;5ª;07h00-07h50;STEAM;9A
+Leila;5ª;07h50-08h40;STEAM;9A
+Leila;5ª;08h40-09h00;Intervalo;Intervalo
+Leila;5ª;15h00-15h50;STEAM;6B
+Leila;5ª;15h50-16h10;Intervalo;Intervalo
+Leila;5ª;16h10-17h00;STEAM;6B
+Leila;5ª;17h00-17h50;STEAM;7A
+Leila;5ª;17h50-18h40;STEAM;7A
+Leila;6ª;07h00-07h50;STEAM;8A
+Leila;6ª;07h50-08h40;STEAM;8A
+Leila;6ª;08h40-09h00;Intervalo;Intervalo
+Leila;6ª;09h00-09h50;STEAM;9B
+Leila;6ª;09h50-10h40;STEAM;9B
+Leila;6ª;10h40-11h30;STEAM;8B
+Leila;6ª;11h30-12h20;STEAM;8B
+Leila;6ª;15h50-16h10;Intervalo;Intervalo
+Suzana;2ª;08h40-09h00;Intervalo;Intervalo
+Suzana;2ª;10h40-11h30;Personaliza;6A/6B
+Suzana;2ª;11h30-12h20;Personaliza;6A/6B
+Suzana;2ª;13h20-14h10;Personaliza;9A/9B
+Suzana;2ª;14h10-15h00;Personaliza;9A/9B
+Suzana;2ª;15h00-15h50;Personaliza;1A/B EM
+Suzana;2ª;15h50-16h10;Intervalo;Intervalo
+Suzana;2ª;16h10-17h00;Personaliza;1A/B EM
+Suzana;3ª;08h40-09h00;Intervalo;Intervalo
+Suzana;3ª;10h40-11h30;Personaliza;7A/7B
+Suzana;3ª;11h30-12h20;Personaliza;7A/7B
+Suzana;3ª;13h20-14h10;Personaliza;8A/8B
+Suzana;3ª;14h10-15h00;Personaliza;8A/8B
+Suzana;3ª;15h00-15h50;Personaliza;2A/B EM
+Suzana;3ª;15h50-16h10;Intervalo;Intervalo
+Suzana;3ª;16h10-17h00;Personaliza;2A/B EM
+Suzana;4ª;08h40-09h00;Intervalo;Intervalo
+Suzana;4ª;13h20-14h10;DPC;DPC
+Suzana;4ª;14h10-15h00;DPC;DPC
+Suzana;4ª;15h00-15h50;Personaliza;3A EM
+Suzana;4ª;15h50-16h10;Intervalo;Intervalo
+Suzana;4ª;16h10-17h00;Personaliza;3A EM
+Letícia A. Rossi;2ª;07h00-07h50;Matemática;3A
+Letícia A. Rossi;2ª;07h50-08h40;Matemática;3A
+Letícia A. Rossi;2ª;08h40-09h00;Matemática;1A
+Letícia A. Rossi;2ª;09h00-09h50;Intervalo;Intervalo
+Letícia A. Rossi;2ª;09h50-10h40;Matemática;1A
+Letícia A. Rossi;2ª;10h40-11h30;Matemática;2B
+Letícia A. Rossi;2ª;11h30-12h20;Matemática;2B
+Letícia A. Rossi;2ª;17h00-17h50;Matemática;7A
+Letícia A. Rossi;2ª;17h50-18h40;Matemática;7A
+Letícia A. Rossi;3ª;07h00-07h50;Matemática;9A
+Letícia A. Rossi;3ª;07h50-08h40;Matemática;9A
+Letícia A. Rossi;3ª;08h40-09h00;Matemática;1A
+Letícia A. Rossi;3ª;09h00-09h50;Intervalo;Intervalo
+Letícia A. Rossi;3ª;09h50-10h40;Matemática;1A
+Letícia A. Rossi;3ª;10h40-11h30;Matemática;9B
+Letícia A. Rossi;3ª;11h30-12h20;Matemática;9B
+Letícia A. Rossi;3ª;17h00-17h50;Matemática;7A
+Letícia A. Rossi;3ª;17h50-18h40;Matemática;7A
+Letícia A. Rossi;4ª;07h00-07h50;Matemática;1B
+Letícia A. Rossi;4ª;07h50-08h40;Matemática;1B
+Letícia A. Rossi;4ª;08h40-09h00;Matemática;3A
+Letícia A. Rossi;4ª;09h00-09h50;Intervalo;Intervalo
+Letícia A. Rossi;4ª;09h50-10h40;Matemática;3A
+Letícia A. Rossi;4ª;10h40-11h30;Matemática;9A
+Letícia A. Rossi;4ª;11h30-12h20;Matemática;9A
+Letícia A. Rossi;4ª;13h20-14h10;DPC;DPC
+Letícia A. Rossi;4ª;14h10-15h00;DPC;DPC
+Letícia A. Rossi;4ª;15h50-16h10;Intervalo;Intervalo
+Letícia A. Rossi;5ª;07h00-07h50;Matemática;2A
+Letícia A. Rossi;5ª;07h50-08h40;Matemática;2B
+Letícia A. Rossi;5ª;08h40-09h00;Intervalo;Intervalo
+Letícia A. Rossi;5ª;09h00-09h50;Matemática;9B
+Letícia A. Rossi;5ª;09h50-10h40;Matemática;9B
+Letícia A. Rossi;5ª;10h40-11h30;Matemática;1B
+Letícia A. Rossi;5ª;11h30-12h20;Matemática;1B
+Letícia A. Rossi;5ª;13h20-14h10;DPC;DPC
+Letícia A. Rossi;5ª;14h10-15h00;DPC;DPC
+Letícia A. Rossi;5ª;15h50-16h10;Intervalo;Intervalo
+Letícia A. Rossi;6ª;07h00-07h50;Matemática;9B
+Letícia A. Rossi;6ª;07h50-08h40;Matemática;9B
+Letícia A. Rossi;6ª;08h40-09h00;Intervalo;Intervalo
+Letícia A. Rossi;6ª;09h00-09h50;Matemática;9A
+Letícia A. Rossi;6ª;09h50-10h40;Matemática;9A
+Letícia A. Rossi;6ª;10h40-11h30;Matemática;2A
+Letícia A. Rossi;6ª;11h30-12h20;Matemática;2A
+Letícia A. Rossi;6ª;17h00-17h50;Matemática;7A
+Letícia A. Rossi;6ª;17h50-18h40;Matemática;7A
+Vanessa Almeida de Barros;3ª;07h00-07h50;Língua Portuguesa;8B
+Vanessa Almeida de Barros;3ª;07h50-08h40;Língua Portuguesa;8B
+Vanessa Almeida de Barros;3ª;08h40-09h00;Intervalo;Intervalo
+Vanessa Almeida de Barros;3ª;09h00-09h50;Língua Portuguesa;8A
+Vanessa Almeida de Barros;3ª;09h50-10h40;Língua Portuguesa;8A
+Vanessa Almeida de Barros;5ª;08h40-09h00;Intervalo;Intervalo
+Vanessa Almeida de Barros;5ª;09h00-09h50;Língua Portuguesa;8A
+Vanessa Almeida de Barros;5ª;09h50-10h40;Língua Portuguesa;8A
+Vanessa Almeida de Barros;5ª;10h40-11h30;Língua Portuguesa;8B
+Vanessa Almeida de Barros;5ª;11h30-12h20;Língua Portuguesa;8B
+Vanessa Almeida de Barros;6ª;08h40-09h00;Intervalo;Intervalo
+Vanessa Almeida de Barros;6ª;09h00-09h50;Língua Portuguesa;8B
+Vanessa Almeida de Barros;6ª;09h50-10h40;Língua Portuguesa;8B
+Vanessa Almeida de Barros;6ª;10h40-11h30;Língua Portuguesa;8A
+Vanessa Almeida de Barros;6ª;11h30-12h20;Língua Portuguesa;8A
+Vanessa Almeida de Barros;4ª;13h20-14h10;DPC;DPC
+Vanessa Almeida de Barros;4ª;14h10-15h00;DPC;DPC
+Vanessa Almeida de Barros;4ª;15h00-15h50;Língua Portuguesa;7B
+Vanessa Almeida de Barros;4ª;15h50-16h10;Intervalo;Intervalo
+Vanessa Almeida de Barros;4ª;16h10-17h00;Língua Portuguesa;7B
+Vanessa Almeida de Barros;4ª;17h00-17h50;Língua Portuguesa;6A
+Vanessa Almeida de Barros;4ª;17h50-18h40;Língua Portuguesa;6A
+Vanessa Almeida de Barros;5ª;13h20-14h10;Língua Portuguesa;6A
+Vanessa Almeida de Barros;5ª;14h10-15h00;Língua Portuguesa;6A
+Vanessa Almeida de Barros;5ª;15h00-15h50;Língua Portuguesa;7B
+Vanessa Almeida de Barros;5ª;15h50-16h10;Intervalo;Intervalo
+Vanessa Almeida de Barros;5ª;16h10-17h00;Língua Portuguesa;7B
+Vanessa Almeida de Barros;6ª;13h20-14h10;Língua Portuguesa;7B
+Vanessa Almeida de Barros;6ª;14h10-15h00;Língua Portuguesa;7B
+Vanessa Almeida de Barros;6ª;15h00-15h50;Língua Portuguesa;6A
+Vanessa Almeida de Barros;6ª;15h50-16h10;Intervalo;Intervalo
+Vanessa Almeida de Barros;6ª;16h10-17h00;Língua Portuguesa;6A
+Valéria Batista da Motta;2ª;07h00-07h50;Língua Portuguesa;2A
+Valéria Batista da Motta;2ª;07h50-08h40;Língua Portuguesa;2A
+Valéria Batista da Motta;2ª;08h40-09h30;Língua Portuguesa;2B
+Valéria Batista da Motta;2ª;09h30-09h50;Intervalo;Intervalo
+Valéria Batista da Motta;2ª;09h50-10h40;Língua Portuguesa;2B
+Valéria Batista da Motta;2ª;10h40-11h30;Língua Portuguesa;1B
+Valéria Batista da Motta;2ª;11h30-12h20;Língua Portuguesa;1A
+Valéria Batista da Motta;3ª;07h00-07h50;Trilha;1A
+Valéria Batista da Motta;3ª;07h50-08h40;Trilha;1B
+Valéria Batista da Motta;3ª;08h40-09h30;Língua Portuguesa;3A
+Valéria Batista da Motta;3ª;09h30-09h50;Intervalo;Intervalo
+Valéria Batista da Motta;3ª;09h50-10h40;Língua Portuguesa;3A
+Valéria Batista da Motta;3ª;10h40-11h30;Língua Portuguesa;9A
+Valéria Batista da Motta;3ª;11h30-12h20;Língua Portuguesa;9A
+Valéria Batista da Motta;4ª;07h00-07h50;Língua Portuguesa;3A
+Valéria Batista da Motta;4ª;07h50-08h40;Língua Portuguesa;3A
+Valéria Batista da Motta;4ª;08h40-09h30;Língua Portuguesa;1B
+Valéria Batista da Motta;4ª;09h30-09h50;Intervalo;Intervalo
+Valéria Batista da Motta;4ª;09h50-10h40;Língua Portuguesa;1B
+Valéria Batista da Motta;4ª;10h40-11h30;Língua Portuguesa;9B
+Valéria Batista da Motta;4ª;11h30-12h20;Língua Portuguesa;9B
+Valéria Batista da Motta;5ª;07h00-07h50;Língua Portuguesa;2B
+Valéria Batista da Motta;5ª;07h50-08h40;Língua Portuguesa;2A
+Valéria Batista da Motta;5ª;09h30-09h50;Intervalo;Intervalo
+Valéria Batista da Motta;5ª;09h50-10h40;Língua Portuguesa;9A
+Valéria Batista da Motta;5ª;10h40-11h30;Língua Portuguesa;9B
+Valéria Batista da Motta;5ª;11h30-12h20;Língua Portuguesa;9B
+Valéria Batista da Motta;6ª;07h00-07h50;Língua Portuguesa;9A
+Valéria Batista da Motta;6ª;07h50-08h40;Língua Portuguesa;9A
+Valéria Batista da Motta;6ª;08h40-09h30;Língua Portuguesa;1A
+Valéria Batista da Motta;6ª;09h30-09h50;Intervalo;Intervalo
+Valéria Batista da Motta;6ª;09h50-10h40;Língua Portuguesa;1A
+Valéria Batista da Motta;6ª;10h40-11h30;Língua Portuguesa;9B
+Valéria Batista da Motta;6ª;11h30-12h20;Língua Portuguesa;9B
+Valéria Batista da Motta;3ª;13h20-14h10;Língua Portuguesa;7A
+Valéria Batista da Motta;3ª;14h10-15h00;Língua Portuguesa;7A
+Valéria Batista da Motta;3ª;15h50-16h10;Intervalo;Intervalo
+Valéria Batista da Motta;4ª;13h20-14h10;DPC;DPC
+Valéria Batista da Motta;4ª;14h10-15h00;DPC;DPC
+Valéria Batista da Motta;4ª;15h50-16h10;Intervalo;Intervalo
+Valéria Batista da Motta;5ª;15h00-15h50;Língua Portuguesa;7A
+Valéria Batista da Motta;5ª;15h50-16h10;Intervalo;Intervalo
+Valéria Batista da Motta;5ª;16h10-17h00;Língua Portuguesa;7A
+Valéria Batista da Motta;6ª;13h20-14h10;DPC;DPC
+Valéria Batista da Motta;6ª;14h10-15h00;DPC;DPC
+Valéria Batista da Motta;6ª;15h50-16h10;Intervalo;Intervalo
+Valéria Batista da Motta;2ª;15h00-15h50;Língua Portuguesa;7A
+Valéria Batista da Motta;2ª;15h50-16h10;Intervalo;Intervalo
+Valéria Batista da Motta;2ª;16h10-17h00;Língua Portuguesa;7A
+Susimara;2ª;07h00-07h50;Arte;9B
+Susimara;2ª;07h50-08h40;Arte;9B
+Susimara;2ª;08h40-09h00;Intervalo;Intervalo
+Susimara;2ª;09h00-09h50;Arte;9A
+Susimara;2ª;09h50-10h40;Arte;9A
+Susimara;2ª;10h40-11h30;Arte;1A
+Susimara;2ª;11h30-12h20;Arte;1B
+Susimara;3ª;07h00-07h50;Arte;1B
+Susimara;3ª;07h50-08h40;Arte;1A
+Susimara;3ª;08h40-09h00;Intervalo;Intervalo
+Susimara;4ª;07h00-07h50;Arte;8B
+Susimara;4ª;07h50-08h40;Arte;8B
+Susimara;4ª;08h40-09h00;Intervalo;Intervalo
+Susimara;6ª;07h00-07h50;Arte;2A
+Susimara;6ª;07h50-08h40;Arte;2B
+Susimara;6ª;08h40-09h00;Intervalo;Intervalo
+Susimara;6ª;09h00-09h50;Arte;8A
+Susimara;6ª;09h50-10h40;Arte;8A
+Susimara;2ª;15h00-15h50;Arte;6B
+Susimara;2ª;15h50-16h10;Intervalo;Intervalo
+Susimara;2ª;16h10-17h00;Arte;6B
+Susimara;5ª;13h20-14h10;Arte;7A
+Susimara;5ª;14h10-15h00;Arte;7A
+Susimara;5ª;15h00-15h50;Arte;6A
+Susimara;5ª;15h50-16h10;Intervalo;Intervalo
+Susimara;5ª;16h10-17h00;Arte;6A
+Susimara;5ª;17h00-17h50;Arte;7B
+Susimara;5ª;17h50-18h40;Arte;7B
+Melina;2ª;07h00-07h50;Inglês;1A
+Melina;2ª;07h50-08h40;Inglês;1A
+Melina;2ª;08h40-09h00;Intervalo;Intervalo
+Melina;2ª;09h00-09h50;Inglês;3A
+Melina;2ª;09h50-10h40;Inglês;3A
+Melina;2ª;10h40-11h30;Inglês;8A
+Melina;2ª;11h30-12h20;Inglês;8A
+Melina;3ª;07h00-07h50;Inglês;9B
+Melina;3ª;07h50-08h40;Inglês;9B
+Melina;3ª;08h40-09h00;Intervalo;Intervalo
+Melina;3ª;09h00-09h50;Inglês;9A
+Melina;3ª;09h50-10h40;Inglês;9A
+Melina;4ª;08h40-09h00;Intervalo;Intervalo
+Melina;5ª;07h00-07h50;Inglês;8B
+Melina;5ª;07h50-08h40;Inglês;8B
+Melina;5ª;08h40-09h00;Inglês;2A
+Melina;5ª;09h00-09h50;Intervalo;Intervalo
+Melina;5ª;09h50-10h40;Inglês;2B
+Melina;6ª;07h00-07h50;Inglês;1B
+Melina;6ª;07h50-08h40;Inglês;1B
+Melina;6ª;08h40-09h00;Intervalo;Intervalo
+Melina;4ª;13h20-14h10;Inglês;6A
+Melina;4ª;14h10-15h00;Inglês;6A
+Melina;4ª;15h00-15h50;Inglês;7A
+Melina;4ª;15h50-16h10;Intervalo;Intervalo
+Melina;4ª;16h10-17h00;Inglês;7A
+Melina;4ª;17h00-17h50;Inglês;7B
+Melina;4ª;17h50-18h40;Inglês;7B
+Melina;2ª;17h00-17h50;Inglês;6B
+Melina;2ª;17h50-18h40;Inglês;6B
+Talita;2ª;08h40-09h00;Intervalo;Intervalo
+Talita;2ª;10h40-11h30;Educação Física;8B
+Talita;2ª;11h30-12h20;Educação Física;8B
+Talita;2ª;17h00-17h50;Educação Física;6B
+Talita;2ª;17h50-18h40;Educação Física;6B
+Talita;3ª;08h40-09h00;Intervalo;Intervalo
+Talita;3ª;10h40-11h30;Educação Física;1B
+Talita;3ª;11h30-12h20;Educação Física;1B
+Talita;3ª;17h00-17h50;Educação Física;6A
+Talita;3ª;17h50-18h40;Educação Física;6A
+Talita;4ª;07h00-07h50;Educação Física;9B
+Talita;4ª;07h50-08h40;Educação Física;9B
+Talita;4ª;08h40-09h00;Intervalo;Intervalo
+Talita;4ª;09h00-09h50;Educação Física;8A
+Talita;4ª;09h50-10h40;Educação Física;8A
+Talita;4ª;17h00-17h50;Educação Física;7A
+Talita;4ª;17h50-18h40;Educação Física;7A
+Talita;5ª;07h00-07h50;Educação Física;1A
+Talita;5ª;07h50-08h40;Educação Física;1A
+Talita;5ª;08h40-09h00;Educação Física;2B
+Talita;5ª;09h00-09h50;Intervalo;Intervalo
+Talita;5ª;09h50-10h40;Educação Física;2A
+Talita;5ª;10h40-11h30;Educação Física;9A
+Talita;5ª;11h30-12h20;Educação Física;9A
+Talita;6ª;08h40-09h00;Intervalo;Intervalo
+Talita;6ª;17h00-17h50;Educação Física;7B
+Talita;6ª;17h50-18h40;Educação Física;7B
+Rubia;4ª;10h40-11h30;Língua Portuguesa;6A/6B
+Rubia;4ª;11h30-12h20;Língua Portuguesa;6A/6B
+Rubia;5ª;10h40-11h30;Língua Portuguesa;7A/7B
+Rubia;5ª;11h30-12h20;Língua Portuguesa;7A/7B
+Rubia;2ª;13h20-14h10;Língua Portuguesa;6B
+Rubia;2ª;14h10-15h00;Língua Portuguesa;6B
+Rubia;2ª;15h00-15h50;Personaliza;1A/B EM
+Rubia;2ª;15h50-16h10;Intervalo;Intervalo
+Rubia;2ª;17h00-17h50;Língua Portuguesa;6B
+Rubia;2ª;17h50-18h40;Língua Portuguesa;6B
+Rubia;3ª;13h20-14h10;Língua Portuguesa;9A/9B
+Rubia;3ª;14h10-15h00;Língua Portuguesa;9A/9B
+Rubia;3ª;15h00-15h50;Personaliza;1A/B EM
+Rubia;3ª;15h50-16h10;Intervalo;Intervalo
+Rubia;3ª;16h10-17h00;Personaliza;1A/B EM
+Rubia;4ª;13h20-14h10;DPC;DPC
+Rubia;4ª;14h10-15h00;DPC;DPC
+Rubia;4ª;15h00-15h50;Personaliza;2A/B EM
+Rubia;4ª;15h50-16h10;Intervalo;Intervalo
+Rubia;4ª;16h10-17h00;Personaliza;2A/B EM
+Rubia;5ª;13h20-14h10;Língua Portuguesa;8A/8B
+Rubia;5ª;14h10-15h00;Língua Portuguesa;8A/8B
+Rubia;5ª;15h00-15h50;Personaliza;3A EM
+Rubia;5ª;15h50-16h10;Intervalo;Intervalo
+Rubia;5ª;16h10-17h00;Personaliza;3A EM
+Rubia;6ª;17h00-17h50;Língua Portuguesa;6B
+Rubia;6ª;17h50-18h40;Língua Portuguesa;6B
